@@ -1,0 +1,10 @@
+{
+  "id": "sera-hello-world",
+  "name": "Hello SERA 👋",
+  "version": "1.0.0",
+  "description": "Plugin de demostración oficial. Agrega un widget de bienvenida al Dashboard y un botón al Ribbon.",
+  "author": "WolfTeI",
+  "icon": "waving_hand",
+  "entry": "dist/index.js",
+  "style": "dist/style.css"
+}

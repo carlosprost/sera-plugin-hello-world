@@ -1,0 +1,128 @@
+/**
+ * sera-hello-world — Estilos del Plugin de Demostración
+ * Usa las variables CSS globales de SERA para integrarse con cualquier tema.
+ */
+
+/* Contenedor principal del widget */
+.hello-widget {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  height: 100%;
+  font-family: 'Outfit', 'Inter', sans-serif;
+  color: var(--sera-text-color, #e2e8f0);
+}
+
+/* Fila de saludo superior */
+.hw-greeting {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.hw-wave {
+  font-size: 2rem;
+  animation: hw-wave-anim 1.5s ease-in-out infinite;
+  transform-origin: 70% 70%;
+  display: inline-block;
+}
+
+@keyframes hw-wave-anim {
+  0%   { transform: rotate(0deg); }
+  15%  { transform: rotate(14deg); }
+  30%  { transform: rotate(-8deg); }
+  40%  { transform: rotate(14deg); }
+  50%  { transform: rotate(-4deg); }
+  60%  { transform: rotate(10deg); }
+  70%  { transform: rotate(0deg); }
+  100% { transform: rotate(0deg); }
+}
+
+.hw-titulo {
+  margin: 0;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--sera-primary-color, #00bcd4);
+}
+
+.hw-sub {
+  margin: 0;
+  font-size: 0.75rem;
+  opacity: 0.55;
+}
+
+/* Bloque de estadísticas */
+.hw-stats {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  background: rgba(var(--sera-primary-color-rgb, 0, 188, 212), 0.06);
+  border: 1px solid rgba(var(--sera-primary-color-rgb, 0, 188, 212), 0.15);
+  border-radius: 10px;
+  padding: 12px 8px;
+}
+
+.hw-stat {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 2px;
+}
+
+.hw-stat-val {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--sera-primary-color, #00bcd4);
+  line-height: 1;
+  font-variant-numeric: tabular-nums;
+}
+
+.hw-stat-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.8px;
+  opacity: 0.5;
+}
+
+.hw-divider {
+  width: 1px;
+  height: 36px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+/* Footer con reloj y botón */
+.hw-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: auto;
+}
+
+.hw-reloj {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 0.85rem;
+  opacity: 0.5;
+  font-variant-numeric: tabular-nums;
+}
+
+.hw-btn {
+  background: rgba(var(--sera-primary-color-rgb, 0, 188, 212), 0.15);
+  border: 1px solid rgba(var(--sera-primary-color-rgb, 0, 188, 212), 0.3);
+  color: var(--sera-primary-color, #00bcd4);
+  border-radius: 8px;
+  padding: 5px 14px;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-family: inherit;
+
+  &:hover {
+    background: rgba(var(--sera-primary-color-rgb, 0, 188, 212), 0.25);
+    transform: translateY(-1px);
+  }
+
+  &:active {
+    transform: translateY(0px);
+  }
+}
