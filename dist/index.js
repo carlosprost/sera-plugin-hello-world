@@ -151,8 +151,6 @@
     }
   });
 
-  // Notificación de carga exitosa (solo una vez)
-  api.env.showNotification('🧩 Plugin "Hello SERA" cargado correctamente', 'info');
   console.log('[Hello SERA] Plugin inicializado correctamente ✅');
 
 })();
